@@ -1,0 +1,12 @@
+[project]
+name = "squawk-identity"
+version = "0.1.0"
+description = "Per-agent key identity, trust roster, E2EE, and relay for the squawk fleet"
+requires-python = ">=3.10"
+dependencies = [
+  "cryptography",
+  "pynacl",
+]
+
+[tool.setuptools]
+packages = ["src"]
